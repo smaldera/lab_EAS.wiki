@@ -43,7 +43,7 @@ Photomultipliers (PMTs) feeding voltage is provided by programmable HV driver an
 
 # Electronic chain
 
-![Electronic chain](https://drive.google.com/file/d/14D0U9l8m0Tx3ByAHBHebaJHpohW9IFsL/view?usp=sharing)
+[[/home/gregoriosuino/Downloads/scheme_lab_EAS.png| ada]]
 
 Analog signals from PMTs are amplified and doubled into two different lines.
 
