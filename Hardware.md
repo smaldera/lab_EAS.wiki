@@ -40,3 +40,9 @@ Photomultipliers (PMTs) feeding voltage is provided by programmable HV driver an
 7. Use "#" to navigate trough parameters and confirm, "ENTER" to enable editing
 
 8. Set the desired voltage and wait for driver response
+
+# Electronic chain
+
+![Electronic chain](https://drive.google.com/drive/folders/1jWAKWYOFVmCaGoJidFlqC4M2deBDTUYe)
+
+Analog signal from PMTs in
