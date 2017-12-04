@@ -1,4 +1,4 @@
-# Hardware
+# Power Supply
 ## High Voltage (HV) power supply
 HV power supply has 3 main controls:
 * Power ON/OFF
