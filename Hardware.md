@@ -45,4 +45,12 @@ Photomultipliers (PMTs) feeding voltage is provided by programmable HV driver an
 
 ![Electronic chain](https://drive.google.com/drive/folders/1jWAKWYOFVmCaGoJidFlqC4M2deBDTUYe)
 
-Analog signal from PMTs in
+Analog signals from PMTs are amplified and doubled into two different lines.
+
+Signals of line 1 pass through a low threshold discriminator (LTD) that performs another split.
+
+Signals of line 1a are added together (**preche` non sono sincronizzate?**), if the resulting signal exceeds a certain threshold the dual timer engages the TDC start and the ADC gate.
+
+Signals of line 1b drive the 8 ch TDC stop.
+
+Signals of line 2 are ADC synchronized and sent in ADC input.
