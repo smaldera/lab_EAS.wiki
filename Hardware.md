@@ -43,7 +43,7 @@ Photomultipliers (PMTs) feeding voltage is provided by programmable HV driver an
 
 # Electronic chain
 
-[[file:///home/gregoriosuino/Downloads/scheme_lab_EAS.png]]
+[[https://github.com/smaldera/lab_EAS/blob/master/scheme_lab_EAS.png]]
 
 Analog signals from PMTs are amplified and doubled into two different lines.
 
@@ -53,4 +53,4 @@ Signals of line 1a are added together (**preche` non sono sincronizzate?**), if 
 
 Signals of line 1b drive the 8 ch TDC stop.
 
-Signals of line 2 are ADC synchronized and sent in ADC input.
+Signals of line 2 are synchronized and sent in ADC input.
