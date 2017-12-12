@@ -14,4 +14,11 @@ source acquisition codes are in /home/kgdaq/Desktop/Esperienza_EAS/anno
 
 ## Run acquisition code
 
-Acquisition code is read_all, acquisition configuration are written in read.inp
+* Acquisition code read_all.cpp
+* Acquisition configuration file: read.inp
+* Acquisition outputs: 
+    - ADC.dat
+    - ADC.root
+    - TDC.dat
+    - TDC.root
+
